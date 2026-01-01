@@ -1,6 +1,6 @@
 # AUTOMAÇÂO GOOGLE TRENDS 
 
-> Status: em andamento 🚀
+> A automação do Google Trends é para quem precisa de acesso rápido à quantidades absurdas de dados sem precisar sequer abrir o próprio Google Trends. É um projeto que visa praticidade para quem precisa resgatar dados de assuntos mais falados da atualidade. 
 
 ## Tecnologias usadas
 
