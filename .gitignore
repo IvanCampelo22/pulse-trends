@@ -1,0 +1,16 @@
+logs/
+*.logs
+
+venv/
+.env
+
+files/
+
+logger_bot
+__pycache__
+*.pyc
+downloads
+
+data/
+.venv/
+.venv
